@@ -1,0 +1,3 @@
+# Cloudflare Pages route fix for the static SvelteKit export
+# Serve the generated HTML document for the clean /op route without redirecting the browser URL.
+/op /op.html 200
